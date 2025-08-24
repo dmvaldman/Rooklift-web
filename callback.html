@@ -1,0 +1,12 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RookLift OAuth</title>
+<body>
+<script>
+  const url = new URL(location.href);
+  const code = url.searchParams.get('code');
+  const state = url.searchParams.get('state');
+  // Show something simple; CIQ may intercept the redirect before this even renders
+  document.body.textContent = code ? 'Login complete. You can close this tab.' : 'Missing code.';
+</script>
+</body>
